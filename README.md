@@ -60,7 +60,9 @@ The proposed features represent design objectives rather than a deployed or full
 
 ## Project Materials
 
-The CreatorOS presentation outlines the product vision, proposed functionality, and potential applications.
+[View the CreatorOS Project Presentation (PDF)](CreatorOS-Project-Presentation.pdf)
+
+The presentation outlines the product vision, proposed system architecture, AI-powered features, and potential business applications within the livestreaming and creator economy.
 
 ## Author
 
